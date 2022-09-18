@@ -6,4 +6,4 @@ Have a look at the [Readme](https://github.com/muhammadanas0716/Machine-Learning
 
 
 ## Contents
-[[Heart Analysis Classification Problem]]
+[[Heart Disease Classification]]
