@@ -1,4 +1,4 @@
-﻿## Predicting the price of an unknown car. 
+﻿## Goal: Predict the price of an unknown car. 
 
 #### BY: [Montek Singh Kundan](https://github.com/Montekkundan)
 
@@ -25,11 +25,11 @@ Using Linear Regression gave an accuracy of 98% with the test data and 91% with 
 
 ## 1. Cleaning the data
 
-Clearing all the null values from the training data and dropping the rows. And having a clean data.
+Clearing all the null values from the training data and dropping the rows. And having clean data.
 
 ## 1. Feature Selection
 
-Reviewing the data, The top features that change the Price of the vehicle are Location, Fuel type, Transmission and Owner type.
+Reviewing the data, The top features that change the Price of the vehicle are Location, Fuel type, Transmission, and Owner type.
 
 Location:
 
