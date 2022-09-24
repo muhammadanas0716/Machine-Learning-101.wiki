@@ -1,7 +1,4 @@
-﻿
-# Used Cars Price Prediction
-
-## Predicting the price of an unknown car. 
+﻿## Predicting the price of an unknown car. 
 
 #### BY: [Montek Singh Kundan](https://github.com/Montekkundan)
 
