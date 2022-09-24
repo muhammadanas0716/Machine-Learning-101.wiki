@@ -8,6 +8,6 @@ Have a look at the [Readme](https://github.com/muhammadanas0716/Machine-Learning
 ## Contents
 [[Heart Disease Classification]]
 
-[[Titanic Machine Learning from Disaster]
+[[Titanic Machine Learning from Disaster]]
 
 [[Used Car Price Prediction]]
