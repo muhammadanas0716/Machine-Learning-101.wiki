@@ -11,3 +11,5 @@ Have a look at the [Readme](https://github.com/muhammadanas0716/Machine-Learning
 [[Titanic Machine Learning from Disaster]]
 
 [[Used Car Price Prediction]]
+
+[[Sonar Rock Mine Prediction]]
