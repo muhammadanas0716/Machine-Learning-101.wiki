@@ -51,5 +51,3 @@ For this dataset, Kaggle provides a data dictionary that contains information ab
 With all of this being known, let's get started! 
 
 First, we'll import the dataset and start exploring. Since we know the evaluation metric we're trying to minimize, our first goal will be building a baseline model and seeing how it stacks up against the competition.
-
-### Importing the data and preparing it for modeling
