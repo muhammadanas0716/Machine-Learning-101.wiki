@@ -16,4 +16,4 @@ Have a look at the [Readme](https://github.com/muhammadanas0716/Machine-Learning
 
 [[Predicting Rainfall]]
 
-[[House Prediction (UCI/NEW BOSTON)]]
+[[Prediciting Sales of Bulldozers]]
