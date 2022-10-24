@@ -12,14 +12,17 @@ The Spaceship Titanic was an interstellar passenger liner launched a month ago. 
 
 While rounding Alpha Centauri en route to its first destination—the torrid 55 Cancri E—the unwary Spaceship Titanic collided with a spacetime anomaly hidden within a dust cloud. Sadly, it met a similar fate as its namesake from 1000 years before. Though the ship stayed intact, almost half of the passengers were transported to an alternate dimension!
 
-What we'll end up with
+## Data
 
-Since we already have a dataset, we'll approach the problem with the following machine learning modeling framework.
+Looking at the [dataset from Kaggle](https://www.kaggle.com/competitions/spaceship-titanic/data).
 
-| 6 Step Machine Learning Modelling Framework ([read more](https://whimsical.com/9g65jgoRYTxMXxDosndYTB)) |
+There are 2 datasets:
 
-To work through these topics, we'll use Pandas, Matplotlib, and NumPy for data analysis, as well as, Scikit-Learn for machine learning and modeling tasks.
+* Train.csv - Personal records for about two-thirds (~8700) of the passengers, to be used as training data. The target variable is the `Transported` column
+* Test.csv - Personal records for the remaining one-third (~4300) of the passengers, to be used as test data. Your task is to predict the value of `Transported` for the passengers in this set. 
 
-We'll work through each step and by the end of the notebook, we'll have a trained machine-learning model which predicts the sale price of a bulldozer given different characteristics about it.
+## Evaluation
 
-So before further due, let's get started.
+For this problem, [Kaggle has set the evaluation metric to being [classification accuracy](https://developers.google.com/machine-learning/crash-course/classification/accuracy) (Classification Accuracy)](https://www.kaggle.com/competitions/spaceship-titanic/overview/evaluation).
+
+To see how well our model is doing, we'll make our predictions on the test set, create a DataFrame with the results and submit our DataFrame (After converting to CSV) to Kaggle and get out the result.
