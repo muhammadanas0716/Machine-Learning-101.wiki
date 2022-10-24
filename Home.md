@@ -17,3 +17,5 @@ Have a look at the [Readme](https://github.com/muhammadanas0716/Machine-Learning
 [[Predicting Rainfall]]
 
 [[Prediciting Sales of Bulldozers]]
+
+[[Spaceship Titanic]]
