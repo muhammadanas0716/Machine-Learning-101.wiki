@@ -19,3 +19,5 @@ Have a look at the [Readme](https://github.com/muhammadanas0716/Machine-Learning
 [[Prediciting Sales of Bulldozers]]
 
 [[Spaceship Titanic]]
+
+[[Credit Card Fraud Detection]]
