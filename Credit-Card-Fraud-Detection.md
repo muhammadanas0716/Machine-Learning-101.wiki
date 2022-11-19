@@ -1,5 +1,5 @@
 
-# Introduction to the Project
+# Introduction
 
 Hey there, this notebook shall go through a very famous, yet overlooked problem - Credit Card Fraud Detection. This project is special, in the sense that this project is highly imbalanced. To solve this problem we'll use techniques like SMOTE, and we'll surely learn something new.
 
