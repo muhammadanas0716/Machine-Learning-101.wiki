@@ -21,3 +21,5 @@ Have a look at the [Readme](https://github.com/muhammadanas0716/Machine-Learning
 [[Spaceship Titanic]]
 
 [[Credit Card Fraud Detection]]
+
+[[Avocado Price Predictions]]
