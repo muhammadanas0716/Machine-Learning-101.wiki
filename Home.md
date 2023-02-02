@@ -6,11 +6,6 @@ Have a look at the [Readme](https://github.com/muhammadanas0716/Machine-Learning
 
 
 ## Contents
-[[Heart Disease Classification]]
-
-[[Titanic Machine Learning from Disaster]]
-
-[[Used Car Price Prediction]]
 
 [[Sonar Rock Mine Prediction]]
 
@@ -21,5 +16,3 @@ Have a look at the [Readme](https://github.com/muhammadanas0716/Machine-Learning
 [[Spaceship Titanic]]
 
 [[Credit Card Fraud Detection]]
-
-[[Avocado Price Predictions]]
