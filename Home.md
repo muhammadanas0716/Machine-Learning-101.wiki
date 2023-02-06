@@ -8,9 +8,3 @@ Have a look at the [Readme](https://github.com/muhammadanas0716/Machine-Learning
 ## Contents
 
 [[Sonar Rock Mine Prediction]]
-
-
-
-[[Spaceship Titanic]]
-
-[[Credit Card Fraud Detection]]
